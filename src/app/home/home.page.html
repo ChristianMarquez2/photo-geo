@@ -1,0 +1,44 @@
+<ion-app>
+  <ion-header>
+    <ion-toolbar class="gradient-toolbar">
+      <ion-title class="header-title">
+        📍 Fotos con Ubicación
+        <div class="header-subtitle">Registra tus momentos con ubicación exacta</div>
+      </ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+
+  <ion-content class="ion-padding">
+
+    <ion-button expand="block" size="large" shape="round" color="secondary" (click)="onCapture()" [disabled]="loading">
+      {{ loading ? 'Capturando...' : '📸 Tomar foto' }}
+    </ion-button>
+
+    <ion-list *ngIf="photos.list.length" lines="none">
+      <ion-card *ngFor="let p of photos.list" class="photo-card">
+        <img [src]="p.dataUrl" alt="foto" />
+
+        <ion-card-content>
+          <h2>{{ p.timestamp | date:'medium' }}</h2>
+
+          <p class="coords">
+            <ion-icon name="location-outline"></ion-icon>
+            {{ p.latitude }}, {{ p.longitude }}
+          </p>
+
+          <ion-button fill="clear" size="small" color="primary" (click)="openMaps(p.mapsUrl)">
+            Ver en Google Maps
+            <ion-icon name="open-outline" slot="end"></ion-icon>
+          </ion-button>
+
+        </ion-card-content>
+      </ion-card>
+    </ion-list>
+
+    <p *ngIf="!photos.list.length" class="muted">
+      Aún no hay capturas. Toma tu primera foto 📷
+    </p>
+
+  </ion-content>
+</ion-app>

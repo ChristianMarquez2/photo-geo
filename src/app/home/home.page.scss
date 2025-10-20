@@ -1,0 +1,65 @@
+.muted {
+  opacity: 0.6;
+  text-align: center;
+  margin-top: 2rem;
+  font-style: italic;
+}
+
+.photo-card {
+  margin-bottom: 16px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+}
+
+.photo-card img {
+  width: 100%;
+  display: block;
+}
+
+.coords {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+.gradient-toolbar {
+  --background: linear-gradient(135deg, #4b6cb7, #182848);
+  --color: #fff;
+  text-align: center;
+}
+
+.header-title {
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.header-subtitle {
+  font-size: 0.8rem;
+  opacity: 0.8;
+  margin-top: 4px;
+}
+ion-button {
+  margin-top: 1rem;
+  --border-radius: 12px;
+  --background: linear-gradient(135deg, #ff9966, #ff5e62);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.photo-card {
+  margin: 16px 0;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.photo-card h2 {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.coords {
+  opacity: 0.85;
+  font-size: 0.9rem;
+}
