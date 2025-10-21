@@ -66,7 +66,7 @@ export class PhotoService {
       // 📌 Web
       const response = await fetch(photo.webPath);
       const blob = await response.blob();
-      base64Data = await this.blobToBase64(blob) as string;
+      base64Data = await this.blobToBase64(blob) as string; 
       base64Data = base64Data.split(',')[1]; // Solo el base64 puro
     } else {
       throw new Error('No se pudo obtener la imagen.');
