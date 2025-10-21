@@ -1,5 +1,7 @@
 # 📌 Foto-Geo
 
+#Christian Márquez
+
 **Foto-Geo** es una app híbrida desarrollada con **Ionic + Angular** que permite **capturar fotos junto a la ubicación GPS**, almacenarlas de forma local en el dispositivo y mostrarlas en una lista, permitiendo abrir la posición capturada en **Google Maps**.
 
 ---
@@ -61,11 +63,7 @@ android.permission.INTERNET
 android.permission.CAMERA
 android.permission.ACCESS_COARSE_LOCATION
 android.permission.ACCESS_FINE_LOCATION
-⚠️ Importante: En Android moderno, los permisos de cámara y ubicación requieren autorización en tiempo de ejecución. Capacitor se encarga, pero se recomienda:
 
-Probar en dispositivo real
-
-Manejar errores si el usuario deniega permisos
 
 🛠️ Comandos útiles
 bash
@@ -88,11 +86,6 @@ npx cap open android
 bash
 Copiar código
 npm run test
-🩹 Troubleshooting
-Problema	Causa	Solución
-Permission denied	Cámara o GPS denegado	Manejar error del plugin y guiar al usuario
-Ruta inválida (Android)	photo.path en nativo	Asegurar FileProvider y lectura con Filesystem
-Pantalla congelada en Splash	launchAutoHide: false	Llamar SplashScreen.hide() manualmente
 
 📌 Decisiones técnicas destacadas
 CameraResultType.Uri → mejor compatibilidad en Android físico
@@ -103,8 +96,18 @@ FileProvider configurado para acceso a archivos nativos
 
 SplashScreen controlado manualmente para mejor UX
 
-📄 Licencia
-Proyecto base generado con Ionic/Angular. Ver dependencias y créditos en package.json.
+
 
 ✅ Estado del proyecto
 Funcional en Android con captura, geolocalización y persistencia local.
+
+<img width="506" height="840" alt="image" src="https://github.com/user-attachments/assets/de53ba65-eda8-4315-8747-473f13ecf62e" />
+
+<img width="501" height="815" alt="image" src="https://github.com/user-attachments/assets/db3a45ec-4f23-45c0-be8f-9cdd7f75fda1" />
+
+<img width="500" height="807" alt="image" src="https://github.com/user-attachments/assets/f7830ce3-499c-4bb7-a790-46937d09f8d5" />
+
+
+
+
+
